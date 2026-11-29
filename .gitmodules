@@ -70,3 +70,6 @@
 [submodule "llmwiki"]
 	path = llmwiki
 	url = https://github.com/lucasastorian/llmwiki.git
+[submodule "runestone"]
+	path = runestone
+	url = https://github.com/simonbs/runestone.git

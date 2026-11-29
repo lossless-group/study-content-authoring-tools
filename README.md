@@ -59,6 +59,7 @@ since 2026-08-02.
 | [Notesnook](./notesnook) | 2026-11-17 → 2026-11-23 | 14 | 3.4.16-android |
 | [Outline](./outline) | 2026-11-19 → 2026-11-21 | 17 | v1.12.0 |
 | [Pluto](./pluto) | 2026-11-11 (unchanged) | 0 | v1.0.4-src |
+| [Runestone](./runestone) | new pin, 2026-11-17 | — | 0.5.2 (54 commits behind main) |
 | [SilverBullet](./silverbullet) | 2026-11-18 → 2026-11-22 | 37 | 2.12.0 |
 | [SiYuan](./siyuan) | 2026-11-19 (unchanged) | 0 | v3.8.11 |
 | [Trilium](./trilium) | 2026-11-18 → 2026-11-22 | 309 | v0.108.0-rc.1 (new in range) |
@@ -111,6 +112,7 @@ Working checklist for each entry:
 | Academic Markdown editor with Zettelkasten linking and citations | [Zettlr](./zettlr) | GPL-3.0 |
 | Markdown note editor (Qt) with notebook folders on disk | [VNote](./vnote) | LGPL-3.0 |
 | Plugin-driven WYSIWYG Markdown editor *framework* — how editors round-trip Markdown | [Milkdown](./milkdown) | MIT |
+| Native iOS plain-text editor *framework* — Tree-sitter grammars and queries for highlighting, injections and folding; themes keyed by highlight name | [Runestone](./runestone) | MIT |
 
 ### Notebooks whose file is Markdown or plain source
 
@@ -169,6 +171,17 @@ Working checklist for each entry:
   keeps it current. Here as the inverse of Khoj: the agent is the *author*
   of the Markdown store, not just its reader, and the same `VaultFS` tools
   run over local files + SQLite or hosted Postgres + S3. Added 2026-11-27.
+
+- **[Runestone](https://github.com/simonbs/runestone)** — maintained by
+  Simon B. Støvring. A Swift/UIKit plain-text editor framework for iPhone
+  and iPad: line numbers, invisible characters, code and Markdown folding,
+  and syntax highlighting through Tree-sitter grammars plus `.scm` queries
+  that the host app supplies. It stores nothing and reads no files. Here as
+  the study's only native mobile editing surface, and as the opposite of
+  Milkdown: the text is the document and the syntax tree only paints it, so
+  a new format costs a grammar and a query file. Not to be confused with
+  `RunestoneInteractive/rs`, pinned in the curriculum study as
+  `runestone-rs`. Added 2026-11-28.
 
 ## Not pinned (yet)
 
