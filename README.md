@@ -41,6 +41,7 @@ since 2026-08-02.
 | Repo | Commit date, old → new | Commits | Nearest tag at new pin |
 |---|---|---|---|
 | [AFFiNE](./affine) | 2026-11-17 → 2026-11-23 | 8 | v2026.11.22-canary.1003 (canary) |
+| [Alexandrie](./alexandrie) | new pin, 2026-11-08 | — | v8.14.4 (1 commit behind main) |
 | [Anytype](./anytype-ts) | 2026-11-10 → 2026-11-21 | 3 | v0.57.9-alpha |
 | [AppFlowy](./appflowy) | 2026-10-28 (unchanged) | 0 | 0.15.0 |
 | [Baalda](./baalda) | 2026-11-04 → 2026-11-20 | 38 | v0.1.113 |
@@ -103,6 +104,7 @@ Working checklist for each entry:
 |---|---|---|
 | Team wiki storing Markdown-shaped docs, with a public API | [Outline](./outline) | Source-available (BSL 1.1) |
 | Open-source Notion / Confluence alternative | [Docmost](./docmost) | Open core (AGPL-3.0 + `ee/` directories) |
+| Self-hosted wiki that stores Markdown text as is, in MySQL rows, behind a browser-session API | [Alexandrie](./alexandrie) | MIT |
 
 ### Markdown editors & editor frameworks
 
@@ -182,6 +184,13 @@ Working checklist for each entry:
   a new format costs a grammar and a query file. Not to be confused with
   `RunestoneInteractive/rs`, pinned in the curriculum study as
   `runestone-rs`. Added 2026-11-28.
+
+- **[Alexandrie](https://github.com/Smaug6739/Alexandrie)** — maintained by
+  Smaug6739. A self-hosted team wiki: Go API, MySQL, and a Nuxt web app with
+  a CodeMirror 6 editor. Here as the contrast to Outline and Docmost: it
+  saves the Markdown text unchanged instead of converting it. An agent still
+  has no files, API keys or MCP server to use, and the last save wins. Added
+  2026-12-02.
 
 ## Not pinned (yet)
 

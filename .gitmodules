@@ -73,3 +73,6 @@
 [submodule "runestone"]
 	path = runestone
 	url = https://github.com/simonbs/runestone.git
+[submodule "alexandrie"]
+	path = alexandrie
+	url = https://github.com/Smaug6739/Alexandrie.git
